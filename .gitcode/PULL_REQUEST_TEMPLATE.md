@@ -5,7 +5,7 @@ What enhancement intent changed and why?
 ## Target
 
 - enhancement:
-- status:
+- status label:
 - affected repositories:
 - linked coding PRs:
 - release or milestone:

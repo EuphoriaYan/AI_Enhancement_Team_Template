@@ -9,7 +9,7 @@ Before creating or editing an enhancement, read:
 
 1. [README.md](README.md)
 2. [docs/enhancements/README.md](docs/enhancements/README.md)
-3. [docs/enhancements/TEMPLATE.md](docs/enhancements/TEMPLATE.md)
+3. [.gitcode/ISSUE_TEMPLATE/enhancement.md](.gitcode/ISSUE_TEMPLATE/enhancement.md)
 4. [docs/releases/README.md](docs/releases/README.md) when release scope is
    affected
 5. [examples/](examples/) only when working on a scenario-shaped example
@@ -20,8 +20,8 @@ Before creating or editing an enhancement, read:
   implementation evidence for implementation details.
 - Do not duplicate class, interface, or dependency graphs from source. The main
   repository owns generated structure evidence.
-- Treat every enhancement as a feature proposal. Keep it tied to a concrete
-  problem, feature, owner review route, wave plan, and release intent.
+- Treat every enhancement as an issue-first feature record. Keep it tied to a
+  concrete problem, feature, owner review route, wave plan, and release intent.
 - Keep the template generic; put scenario-shaped material under `examples/`.
 - Name responsible humans for product, architecture or SIG review, test
   acceptance, and release ownership when those areas are affected.
@@ -32,7 +32,7 @@ Before creating or editing an enhancement, read:
 ## Done Means
 
 - problem, goal, non-goals, affected repositories, and owner route are clear;
-- owner review, wave plan, and version scheduling fields are filled or
+- status labels, owner review, wave plan, and version scheduling fields are filled or
   explicitly marked not applicable;
 - acceptance scenarios and evidence expectations are testable;
 - linked coding repository PRs exist when implementation is active;
