@@ -26,8 +26,7 @@ AI_Enhancement_Team_Template/
 |-- AGENTS.md
 |-- docs/
 |   |-- enhancements/
-|   |   |-- README.md
-|   |   `-- TEMPLATE.md
+|   |   `-- README.md
 |   `-- releases/
 |       `-- README.md
 `-- examples/
@@ -36,15 +35,15 @@ AI_Enhancement_Team_Template/
 
 ## Collaboration With The Coding Repository
 
-1. Create or update an enhancement proposal for new feature work.
-2. Use owner review to accept or reject the proposal before implementation
+1. Create or update an enhancement issue for new feature work.
+2. Use owner review and issue labels to accept or reject the issue before implementation
    relies on it.
 3. Record wave plan and target version or milestone.
-4. Link the enhancement proposal from coding repository PRs.
+4. Link the enhancement issue from coding repository PRs.
 5. Keep detailed implementation plans, module cards, code graph impact, tests,
    and migration evidence in the coding repository.
-6. Mark the enhancement finished only after linked code PRs, release evidence,
-   and owner sign-off are complete.
+6. Mark the enhancement issue finished only after linked code PRs, release
+   evidence, and owner sign-off are complete.
 
 Bug fixes do not need an enhancement. They should be tracked by issues in the
 coding repository.

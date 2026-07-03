@@ -1,14 +1,11 @@
 # Enhancement: <short title>
 
-Status: draft / accepted / implementing / finished / closed / rejected / superseded
-Enhancement owner:
-Product or scenario owner:
-Architecture or SIG reviewer:
-Test acceptance owner:
-Release or operation owner:
-Target version or milestone:
-Created:
-Last updated:
+Labels to apply:
+
+- `type/enhancement`
+- one status label: `status/draft`, `status/accepted`, `status/working`,
+  `status/finished`, `status/closed`, `status/rejected`, or
+  `status/superseded`
 
 ## Problem
 
@@ -65,7 +62,7 @@ implementation details in coding repository PRs.
 
 ## Scenario Acceptance
 
-Describe the scenario evidence expected from the main repository.
+Describe the scenario evidence expected from the coding and test repositories.
 
 | Scenario | User or system value | Evidence expected | Owner |
 |---|---|---|---|
@@ -82,7 +79,7 @@ Describe the scenario evidence expected from the main repository.
 
 ## Implementation Coordination
 
-How should linked code repositories coordinate implementation?
+How should linked coding repositories coordinate implementation?
 
 Keep code-level plans in coding repository PRs. This section only names
 coordination expectations and links.
