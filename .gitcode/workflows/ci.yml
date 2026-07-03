@@ -1,0 +1,19 @@
+name: ci
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  governance-checks:
+    runs-on: euleros-2.10.1
+    steps:
+      - uses: checkout-action@0.0.1
+
+      - name: Check markdown links
+        run: cd repo_workspace && bash tools/ci/check-markdown-links.sh
+
+      - name: Check enhancement shape
+        run: cd repo_workspace && bash tools/ci/check-enhancement-shape.sh

@@ -1,0 +1,6 @@
+---
+alwaysApply: true
+---
+
+Read `AGENTS.md` before editing enhancement records. Keep product intent in this
+repository and implementation details in the linked coding repository.
