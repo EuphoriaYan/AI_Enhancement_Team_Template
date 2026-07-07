@@ -2,5 +2,8 @@
 alwaysApply: true
 ---
 
-Read `AGENTS.md` before editing enhancement records. Keep product intent in this
-repository and implementation details in the linked coding repository.
+Read `AGENTS.md` before editing enhancement records. Use this repository for
+confidential enterprise demand, not public feature requests. Keep product intent
+here and implementation details in the linked coding repository. Use issue
+labels for enhancement status, and use sanitized handoff RFC URLs only where
+coding repository visibility allows it.

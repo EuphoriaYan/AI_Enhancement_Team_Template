@@ -7,6 +7,9 @@ Labels to apply:
   `status/finished`, `status/closed`, `status/rejected`, or
   `status/superseded`
 
+Use this template for confidential enterprise requirements. Public feature
+requests should be filed directly in the coding repository.
+
 ## Problem
 
 What user, product, operational, or platform problem needs to be solved?
@@ -25,19 +28,22 @@ What will not be solved by this enhancement?
 |---|---|
 | repositories | |
 | coding repository PRs | |
+| handoff RFC URL | |
 | modules or components | |
 | public SPI/API or config | |
 | dependencies or licenses | |
 | deployment or operations | |
 | release or milestone | |
+| private source link, if allowed | |
 
 ## Owner Review
 
 | Review area | Required reviewer | Decision | Notes |
 |---|---|---|---|
+| maintainer triage | | pending / accepted / rejected / not applicable | |
 | product or scenario | | pending / accepted / rejected / not applicable | |
-| affected module owner | | pending / accepted / rejected / not applicable | |
-| architecture or SIG | | pending / accepted / rejected / not applicable | |
+| Technical Committee | | pending / accepted / rejected / not applicable | |
+| affected owner or maintainer | | pending / accepted / rejected / not applicable | |
 | test acceptance | | pending / accepted / rejected / not applicable | |
 | release or operations | | pending / accepted / rejected / not applicable | |
 
@@ -85,11 +91,20 @@ Keep code-level plans in coding repository PRs. This section only names
 coordination expectations and links.
 
 - primary code repository:
+- handoff requirement URL:
 - expected coding PR links:
 - expected generated structure evidence:
 - one-module or multi-module expectation:
 - migration expectation:
 - rollback expectation:
+
+## Handoff And Privacy Check
+
+- public summary is sanitized:
+- confidential source material remains outside this repository:
+- handoff RFC is required before coding starts: yes / no / not applicable
+- public coding repository can cite the handoff URL: yes / no / not applicable
+- reason if no handoff RFC is needed:
 
 ## Release Notes Input
 

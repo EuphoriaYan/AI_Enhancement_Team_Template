@@ -1,0 +1,42 @@
+- name: type/enhancement
+  color: "0E8A16"
+  description: New feature or planned capability.
+- name: type/release
+  color: "5319E7"
+  description: Release intent, milestone, or release notes planning.
+- name: type/process
+  color: "C5DEF5"
+  description: Repository process, template, or governance update.
+- name: status/draft
+  color: "D4C5F9"
+  description: Intent is being shaped and can still be rejected, closed, or superseded.
+- name: status/accepted
+  color: "0E8A16"
+  description: Technical Committee accepted feature intent, rough scope, waves, and acceptance bar.
+- name: status/working
+  color: "FBCA04"
+  description: Linked coding repository work is active.
+- name: status/finished
+  color: "006B75"
+  description: Implementation, evidence, release notes, and owner sign-off are complete.
+- name: status/closed
+  color: "D93F0B"
+  description: No further work is planned without implying rejection.
+- name: status/rejected
+  color: "B60205"
+  description: Draft issue was rejected as written.
+- name: status/superseded
+  color: "BFDADC"
+  description: Replaced by another enhancement issue or release plan.
+- name: review/maintainer
+  color: "C2E0C6"
+  description: Maintainer triage or repository hygiene review is needed.
+- name: review/technical-committee
+  color: "1D76DB"
+  description: Technical Committee decision is needed.
+- name: review/test
+  color: "F9D0C4"
+  description: Test acceptance review is needed.
+- name: review/release
+  color: "FEF2C0"
+  description: Release or operations review is needed.
