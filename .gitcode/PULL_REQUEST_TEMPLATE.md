@@ -1,35 +1,27 @@
 ## Summary
 
-What enhancement intent changed and why?
+What internal enhancement intent, handoff requirement, labels, or release planning
+changed and why?
 
 ## Target
 
-- enhancement:
-- status:
+- enhancement issue:
+- handoff RFC:
+- status label:
 - affected repositories:
 - linked coding PRs:
 - release or milestone:
 
-## Ownership
+## Review Route
 
-- enhancement owner:
-- product or scenario owner:
-- architecture or SIG reviewer:
+- maintainer triage:
+- Technical Committee decision:
+- product or scenario reviewer:
+- affected owner or maintainer:
 - test acceptance owner:
 - release or operation owner:
 
-## Acceptance
-
-- scenarios:
-- evidence expected from coding repositories:
-- release notes impact:
-- owner review impact:
-- wave plan impact:
-- version scheduling impact:
-- operations or incident response impact:
-- dependency, license, or security impact:
-
-## Boundary Check
+## Handoff, Privacy, and Boundary Check
 
 - [ ] I did not include implementation details that belong in the coding repo.
 - [ ] I did not duplicate code graph, class, interface, or dependency facts.
@@ -39,8 +31,14 @@ What enhancement intent changed and why?
       scope changed.
 - [ ] I documented release, operations, dependency, license, or security impact
       when applicable.
+- [ ] I sanitized handoff RFC content and kept private source material out of
+      public files.
+- [ ] I did not require public coding repositories to link confidential internal
+      demand records.
 
-## Commands Run
+## Evidence
+
+Commands run:
 
 ```text
 

@@ -1,0 +1,157 @@
+name: Internal Enhancement
+description: Shape confidential enterprise feature work before coding repository implementation.
+title: "[Internal Enhancement] "
+labels:
+  - type/enhancement
+  - status/draft
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this issue for confidential enterprise feature work. Public feature
+        requests should be filed directly in the coding repository. Keep raw
+        confidential demand in the approved private channel, and write only
+        sanitized handoff requirements under `rfcs/` when a coding repository or
+        AI tool needs stable context.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What user, product, operational, or platform problem needs to be solved?
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What observable outcome should exist when this enhancement is finished?
+    validations:
+      required: true
+  - type: textarea
+    id: non-goals
+    attributes:
+      label: Non-goals
+      description: What is intentionally out of scope?
+    validations:
+      required: true
+  - type: textarea
+    id: affected-scope
+    attributes:
+      label: Affected Scope
+      description: Name affected repositories, modules, public contracts, dependencies, deployment, and release scope.
+      value: |
+        - repositories:
+        - coding repository PRs:
+        - handoff RFC URL:
+        - modules or components:
+        - public SPI/API or config:
+        - dependencies or licenses:
+        - deployment or operations:
+        - release or milestone:
+        - private source link, if allowed:
+    validations:
+      required: true
+  - type: textarea
+    id: owner-review
+    attributes:
+      label: Owner Review
+      description: Name required humans and current decisions.
+      value: |
+        | Review area | Required reviewer | Decision | Notes |
+        |---|---|---|---|
+        | maintainer triage | | pending / accepted / rejected / not applicable | |
+        | product or scenario | | pending / accepted / rejected / not applicable | |
+        | Technical Committee | | pending / accepted / rejected / not applicable | |
+        | affected owner or maintainer | | pending / accepted / rejected / not applicable | |
+        | test acceptance | | pending / accepted / rejected / not applicable | |
+        | release or operations | | pending / accepted / rejected / not applicable | |
+    validations:
+      required: true
+  - type: textarea
+    id: wave-plan
+    attributes:
+      label: Wave Plan
+      description: Split delivery into reviewable waves from baseline through hardening.
+      value: |
+        | Wave | Purpose | Expected coding PRs or tags | Acceptance evidence | Exit criteria |
+        |---|---|---|---|---|
+        | W0 | baseline or investigation | | | |
+        | W1 | first deliverable slice | | | |
+        | W2 | hardening or release readiness | | | |
+    validations:
+      required: true
+  - type: textarea
+    id: version-scheduling
+    attributes:
+      label: Version Scheduling
+      value: |
+        - target version:
+        - release candidate tag source:
+        - scheduling decision owner:
+        - must ship with:
+        - may slip if:
+    validations:
+      required: true
+  - type: textarea
+    id: scenario-acceptance
+    attributes:
+      label: Scenario Acceptance
+      description: Describe scenario evidence expected from coding and test repositories.
+      value: |
+        | Scenario | User or system value | Evidence expected | Owner |
+        |---|---|---|---|
+        | | | | |
+    validations:
+      required: true
+  - type: textarea
+    id: boundary-expectations
+    attributes:
+      label: Boundary Expectations
+      value: |
+        - module or component ownership:
+        - public contract compatibility:
+        - dependency and license policy:
+        - data or state ownership:
+        - deployment and operations responsibility:
+        - incident response responsibility:
+    validations:
+      required: true
+  - type: textarea
+    id: implementation-coordination
+    attributes:
+      label: Implementation Coordination
+      value: |
+        - primary code repository:
+        - handoff requirement URL:
+        - expected coding PR links:
+        - expected generated structure evidence:
+        - one-module or multi-module expectation:
+        - migration expectation:
+        - rollback expectation:
+    validations:
+      required: true
+  - type: textarea
+    id: handoff-privacy-check
+    attributes:
+      label: Handoff And Privacy Check
+      value: |
+        - public summary is sanitized:
+        - confidential source material remains outside this repository:
+        - handoff RFC is required before coding starts: yes / no / not applicable
+        - public coding repository can cite the handoff URL: yes / no / not applicable
+        - reason if no handoff RFC is needed:
+    validations:
+      required: true
+  - type: textarea
+    id: release-notes
+    attributes:
+      label: Release Notes Input
+      description: What should release notes say if this ships?
+  - type: textarea
+    id: open-questions
+    attributes:
+      label: Open Questions
+      value: |
+        | Question | Owner | Needed by |
+        |---|---|---|
+        | | | |
